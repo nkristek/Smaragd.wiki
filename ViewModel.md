@@ -5,7 +5,7 @@ The `ViewModel` abstract class provides a base implementation for a viewmodel in
 `ViewModel` implements an `IsDirty` property which is initially **false**.
 If the `PropertyChanged` event handler is raised and the `IsDirtyIgnoredAttribute` is not defined on the property (or on notified properties via `PropertySourceAttribute`), `IsDirty` will be set to **true**. 
 
-For example:
+A basic example:
 ```csharp
 private bool _myProperty;
 
