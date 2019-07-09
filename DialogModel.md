@@ -1,0 +1,1 @@
+The `DialogModel` abstract class provides a `Title` property and inherits from `ValidatingViewModel`.
