@@ -27,4 +27,4 @@ public class TestCommand
 }
 ```
 
-The `AsyncViewModelCommand<T>` class implements a virtual `AllowsConcurrentExecution` property which defaults to **false**. If concurrent execution is allowed, override the property accordingly. An internal thread safe counter is used to determine, if any execution is running to correctly evaluate the state of the `IsWorking` property.
+The `AsyncViewModelCommand<T>` class implements a virtual `AllowsConcurrentExecution` property which defaults to **false**. If concurrent execution is allowed, override the property accordingly. An internal thread safe counter is used to determine if any execution is running to correctly evaluate the state of the `IsWorking` property.
