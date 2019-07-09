@@ -4,7 +4,6 @@ The `ValidatingViewModel` abstract class provides an implementation of the `INot
 
 To set the errors of a property use the `SetErrors` method. It's important to set the errors every time validation is performed. When no errors exist, set an empty enumeration.
 
-A basic example:
 ```csharp
 private object _myProperty;
 
