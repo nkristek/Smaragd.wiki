@@ -1,4 +1,4 @@
-The `ValidatingViewModel` abstract class provides an implementation of the `INotifyDataErrorInfo` interface.
+The `ValidatingViewModel` abstract class provides an implementation of the `INotifyDataErrorInfo` interface and inherits from `ViewModel`.
 
 # SetErrors
 
