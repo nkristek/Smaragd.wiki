@@ -4,7 +4,6 @@ It includes `SetProperty<T>` methods to set the value of a property to the respe
 
 If you need to manually raise events on the `PropertyChanging` or `PropertyChanged` event handlers, it's recommended to use the `NotifyPropertyChanging` or `NotifyPropertyChanged` methods.
 
-A basic example:
 ```csharp
 private object _myProperty;
 
