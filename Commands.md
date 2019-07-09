@@ -6,16 +6,16 @@ A basic example of a `ViewModelCommand<T>`:
 public class TestCommand
     : ViewModelCommand<MyViewModel>
 {
-    protected override bool CanExecute(MyViewModel viewModel, object parameter)
-    {
-        return viewModel.MyProperty > 0;
-    }
-
     protected override void OnParentPropertyChanged(object sender, PropertyChangedEventArgs e)
     {
         if (e == null || String.IsNullOrEmpty(e.PropertyName) 
         || e.PropertyName.Equals(nameof(MyViewModel.MyProperty)))
             NotifyCanExecuteChanged();
+    }
+
+    protected override bool CanExecute(MyViewModel viewModel, object parameter)
+    {
+        return viewModel.MyProperty > 0;
     }
 
     protected override void Execute(MyViewModel viewModel, object parameter)
