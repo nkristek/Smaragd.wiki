@@ -27,4 +27,4 @@ public object MyProperty
 
 # IsValid
 
-The `IsValid` property is a convenient way to, for example, bind the `IsEnabled` state of a button without the use of a converter to invert the value of `HasErrors`.
+The `IsValid` property is a convenient way to, for example, bind to the `IsEnabled` state of a button without the use of a converter to invert the value of `HasErrors`.
