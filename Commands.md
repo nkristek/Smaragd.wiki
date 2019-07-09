@@ -13,7 +13,8 @@ public class TestCommand
 
     protected override void OnParentPropertyChanged(object sender, PropertyChangedEventArgs e)
     {
-        if (e == null || String.IsNullOrEmpty(e.PropertyName) || e.PropertyName.Equals(nameof(MyViewModel.MyProperty)))
+        if (e == null || String.IsNullOrEmpty(e.PropertyName) 
+        || e.PropertyName.Equals(nameof(MyViewModel.MyProperty)))
             NotifyCanExecuteChanged();
     }
 
