@@ -39,9 +39,8 @@ Attributes are usable on properties of classes inheriting from `ViewModel`:
 
 ### Interfaces:
 - [`IAsyncCommand: ICommand`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/Commands/IAsyncCommand.cs)
-- [`INamedCommand: ICommand`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/Commands/INamedCommand.cs)
 - [`IBindableCommand: ICommand, IBindable`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/Commands/IBindableCommand.cs)
-- [`IViewModelCommand: INamedCommand, IBindableCommand`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/Commands/IViewModelCommand.cs)
+- [`IViewModelCommand: IBindableCommand`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/Commands/IViewModelCommand.cs)
 
 ### Classes:
 - [`ViewModelCommand<TViewModel>: Bindable, IViewModelCommand`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/Commands/ViewModelCommand.cs)
@@ -54,6 +53,7 @@ Attributes are usable on properties of classes inheriting from `ViewModel`:
 
 ### Classes:
 - [`FuncValidation<TValue, TResult>: IValidation<TValue, TResult>`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/Validation/FuncValidation.cs)
+- [`PredicateValidation<TValue>: IValidation<TValue, bool>`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/Validation/PredicateValidation.cs)
 
 ## Helpers
 
