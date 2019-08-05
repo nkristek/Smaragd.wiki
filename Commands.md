@@ -3,7 +3,7 @@ The `ViewModelCommand<T>` and `AsyncViewModelCommand<T>` abstract classes provid
 The virtual `OnContextPropertyChanging` and `OnContextPropertyChanged` methods are automatically reattached every time the `Context` property changes. They can be used to raise events on the `CanExecuteChanged` event handler, if a specific property changes which is used in the `CanExecute` method. Please note, that a **null** or empty value of the property name indicates, that all properties should be reevaluated. 
 
 ```csharp
-public class TestCommand
+public class MyCommand
     : ViewModelCommand<MyViewModel>
 {
     protected override void OnContextPropertyChanged(object sender, PropertyChangedEventArgs e)
