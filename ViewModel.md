@@ -1,4 +1,4 @@
-The `ViewModel` abstract class provides a base implementation for a viewmodel in the MVVM architecture. It implements the `INotifyPropertyChanging` and `INotifyPropertyChanged` interfaces by inheriting from `Bindable` and has some additional features.
+The `ViewModel` abstract class provides a base implementation for a viewmodel in the MVVM architecture. It implements the `INotifyPropertyChanging`, `INotifyPropertyChanged` and `INotifyDataErrorInfo` interfaces by inheriting from `ValidatingBindable` and has some additional features.
 
 # IsDirty
 
