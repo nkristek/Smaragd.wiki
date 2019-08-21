@@ -1,1 +1,1 @@
-The `DialogModel` abstract class provides a `Title` property.
+The `DialogModel` abstract class provides a `Title` property and inherits from `ViewModel`.
