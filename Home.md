@@ -2,9 +2,9 @@ Welcome to the documentation of Smaragd!
 
 For a more detailed explanation of each class, please visit the pages below:
 - [[Bindable]]
+- [[ValidatingBindable]]
 - [[ViewModel]]
 - [[TreeViewModel]]
-- [[ValidatingViewModel]]
 - [[DialogModel]]
 - [[Commands]]
 
@@ -16,16 +16,16 @@ This library provides the following classes/interfaces:
 
 ### Interfaces:
 - [`IBindable: INotifyPropertyChanging, INotifyPropertyChanged`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/ViewModels/IBindable.cs)
-- [`IViewModel: IBindable`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/ViewModels/IViewModel.cs)
-- [`IValidatingViewModel: IViewModel, INotifyDataErrorInfo`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/ViewModels/IValidatingViewModel.cs)
+- [`IValidatingBindable: IBindable, INotifyDataErrorInfo`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/ViewModels/IValidatingBindable.cs)
+- [`IViewModel: IValidatingBindable`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/ViewModels/IViewModel.cs)
 - [`IDialogModel: IViewModel`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/ViewModels/IDialogModel.cs)
 - [`ITreeViewModel: IViewModel`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/ViewModels/ITreeViewModel.cs)
 
 ### Classes:
 - [`Bindable: IBindable`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/ViewModels/Bindable.cs)
-- [`ViewModel: Bindable, IViewModel`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/ViewModels/ViewModel.cs)
-- [`ValidatingViewModel: ViewModel, IValidatingViewModel`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/ViewModels/ValidatingViewModel.cs)
-- [`DialogModel: ValidatingViewModel, IDialogModel`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/ViewModels/DialogModel.cs)
+- [`ValidatingBindable: Bindable, IValidatingBindable`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/ViewModels/ValidatingBindable.cs)
+- [`ViewModel: ValidatingBindable, IViewModel`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/ViewModels/ViewModel.cs)
+- [`DialogModel: ViewModel, IDialogModel`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/ViewModels/DialogModel.cs)
 - [`TreeViewModel: ViewModel, ITreeViewModel`](https://github.com/nkristek/Smaragd/blob/master/src/Smaragd/ViewModels/TreeViewModel.cs)
 
 ## Attributes:
