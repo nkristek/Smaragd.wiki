@@ -34,6 +34,10 @@ An exception is the `IsReadOnly` property itself or any property with the `IsRea
 
 `ViewModel` implements an `IsUpdating` property. This property can be used to indicate if the instance is currently being updated.
 
+# IsValid
+
+The `IsValid` property is a convenient way to, for example, bind to the `IsEnabled` state of a button without the use of a converter to invert the value of `HasErrors`.
+
 # PropertySourceAttribute
 
 The `PropertySourceAttribute` on a property indicates that the property depends on other properties and that they should be reevaluated, if any of the named properties change.
