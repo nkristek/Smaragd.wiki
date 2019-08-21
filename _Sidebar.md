@@ -2,8 +2,8 @@
 - [Overview](https://github.com/nkristek/Smaragd/wiki/Home#Overview)
 # Documentation
 - [[Bindable]]
+- [[ValidatingBindable]]
 - [[ViewModel]]
 - [[TreeViewModel]]
-- [[ValidatingViewModel]]
 - [[DialogModel]]
 - [[Commands]]
